@@ -1,7 +1,7 @@
 ---
 audience: all
 owner: Malashkin
-updated: 2026-11-24
+updated: 2026-12-10
 ---
 
 # Changelog
@@ -9,6 +9,11 @@ updated: 2026-11-24
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The app has no version tags yet, so entries are grouped by date.
 
 ## [Unreleased]
+
+## [1.4.0] — 2026-12-10
+
+### Note
+- **Install 1.4.0 by hand once if you have 1.2.0 or older.** This release is signed with a new “JustTellMe Local Signing” certificate, so the built-in updater of older builds refuses it (“signed with a different certificate”). Download `JustTellMe.zip` from this release, replace the app in Applications and grant Microphone and Accessibility again. Later updates arrive automatically.
 
 ### Added
 - **Archive for lists.** Right-click a list in the sidebar (or “Edit List…”) → “Move to Archive”: it leaves the sidebar, its command words stop working, the entries stay. “Archive (n)” in the sidebar opens, restores or deletes archived lists; on restore, command words another list took meanwhile are dropped and you are told. “Delete List…” is in the same right-click menu.
